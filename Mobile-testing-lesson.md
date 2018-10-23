@@ -1,4 +1,4 @@
-Welcome to the Mobile manual testing lesson wiki!
+![Mobile_testing_process](https://github.com/AnnaKlueva/Mobile_manual_testing_lesson/blob/master/mobileTesting/11uiTesting_banner_graphics.png)Welcome to the Mobile manual testing lesson wiki!
 ***
 ###### ⬇️ Что такое мобильное приложение?
 ###### ⬇️ Типы мобильных приложений
