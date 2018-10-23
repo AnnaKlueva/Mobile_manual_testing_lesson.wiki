@@ -1,9 +1,6 @@
-![Mobile_testing_process](https://github.com/AnnaKlueva/Mobile_manual_testing_lesson/blob/master/mobileTesting/11uiTesting_banner_graphics.png)Welcome to the Mobile manual testing lesson wiki!
-***
-###### ⬇️ Что такое мобильное приложение?
-###### ⬇️ Типы мобильных приложений
+![Mobile_testing_process](https://github.com/AnnaKlueva/Mobile_manual_testing_lesson/blob/master/mobileTesting/11uiTesting_banner_graphics.png)
 
-<p>📖 Что такое мобильное приложение?</p>
+<p>📖 Введение</p>
 <p><b>Мобильные приложения</b> – это приложение, которые предназначены для работы на мобильных устройствах (Android, iOS, Windows 10 Mobile, BlackBerry и многие другие), написаны на языке высокого уровня и позволяют выполнять различные действия в зависимости от своего функционала.</p>
 
 <p><b>Типы тестирования мобильных приложений</b></p>
