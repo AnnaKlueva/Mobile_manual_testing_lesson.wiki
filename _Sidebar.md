@@ -1,5 +1,4 @@
 * [Что такое мобильное тестирование?](https://github.com/AnnaKlueva/Mobile_manual_testing_lesson/wiki/Mobile-testing-lesson)
-* Типы мобильных приложений
 * [Планирование тестирования(эмулятор vs симулятор)](https://github.com/AnnaKlueva/Mobile_manual_testing_lesson/wiki/Планирование-тестирования)
 * [Типы тестирования мобильных приложений](https://github.com/AnnaKlueva/Mobile_manual_testing_lesson/wiki/Типы-тестирования-мобильных-приложений)
 * [Частые дефекты в тестировании мобильных приложений](https://github.com/AnnaKlueva/Mobile_manual_testing_lesson/wiki/Частые-дефекты-в-тестировании-мобильных-приложений)
